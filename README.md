@@ -41,6 +41,9 @@ Projeto de jogo da cobrinha, demonstrando conhecimentos em lógica de programaç
 ### 💈 [agenda_barbearia](https://github.com/iandreluixz/agenda_barbearia)
 Sistema de agendamento para barbearia, desenvolvido com Node.js, TypeScript e PostgreSQL, com regras de agendamento, banco de dados e envio de e-mails.
 
+### 🎬 [PoroFlix](https://github.com/iandreluixz/Poro-Flix)
+Catálogo de filmes e séries desenvolvido com HTML, CSS e JavaScript, consumindo a API do TMDB com `fetch()`. Inclui busca, filtros por gênero, paginação e páginas com detalhes dos títulos.
+
 ---
 
 📫 **Contato:**
