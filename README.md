@@ -1,52 +1,40 @@
-# André Luiz
+# Olá, eu sou André Luiz 👋
 
----
+🎓 Estudante de Análise e Desenvolvimento de Sistemas no **UNILAVRAS**<br>
+💻 Desenvolvedor Backend em formação, com interesse em APIs REST<br>
+🎯 Em busca de uma oportunidade de estágio em desenvolvimento
 
-👨‍💻 Desenvolvedor Backend em formação, com foco em APIs REST utilizando Node.js, Express e PostgreSQL.
+Tenho estudado **Node.js, Express e PostgreSQL** para construir APIs e aplicações. Também estou aprendendo **Python e FastAPI** e aprofundando meus conhecimentos em lógica, modelagem de dados e boas práticas de desenvolvimento.
 
-🎓 Cursando Análise e Desenvolvimento de Sistemas no UNILAVRAS.
-
-🐍 Atualmente estudando Python desde o básico, com o objetivo de construir APIs com FastAPI.
-
-📚 Estudando lógica de programação, modelagem de banco de dados e boas práticas de Git, documentando meus projetos aqui no GitHub.
-
-💼 Em busca de uma oportunidade de estágio em desenvolvimento Backend.
-
----
-
-🛠️ **Tecnologias:**
+## 🛠️ Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,nodejs,express,postgres,git,github,vscode" alt="Tecnologias que utilizo" />
+  <img src="https://skillicons.dev/icons?i=js,html,css,nodejs,express,postgres,git,github,vscode" alt="JavaScript, HTML, CSS, Node.js, Express, PostgreSQL, Git, GitHub e VS Code" />
 </p>
 
-📖 **Estudando:**
+## 📚 Estudando
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,docker" alt="Tecnologias em estudo" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,docker" alt="Python, FastAPI e Docker" />
 </p>
 
-Próximos passos: SQLAlchemy, testes com pytest e autenticação com JWT.
+**Próximos passos:** SQLAlchemy, testes com pytest e autenticação com JWT.
 
----
+## 🚀 Projetos em destaque
 
-🚀 **Projetos em destaque:**
+### 🎮 [API Campo Minado](https://github.com/iandreluixz/api-campo-minado)
+API REST para um jogo de campo minado, desenvolvida com **Node.js e PostgreSQL**. Inclui cadastro e login, controle de saldo, partidas e regras de negócio.
 
-### 🎮 [api-campo-minado](https://github.com/iandreluixz/api-campo-minado)
-API REST em Node.js e PostgreSQL para um jogo de campo minado, com cadastro e login, controle de saldo, partidas e regras de negócio.
+### 💈 [Agenda Barbearia](https://github.com/iandreluixz/agenda_barbearia)
+Sistema de agendamento desenvolvido com **Node.js, TypeScript e PostgreSQL**, com regras de agendamento e envio de e-mails.
 
-### 🐍 [jogo-da-cobrinha](https://github.com/iandreluixz/jogo-da-cobrinha)
-Projeto de jogo da cobrinha, demonstrando conhecimentos em lógica de programação e desenvolvimento de aplicações.
+### 🎬 [Cinefinder (PoroFlix)](https://github.com/iandreluixz/Cinefinder)
+Catálogo de filmes e séries feito com **HTML, CSS e JavaScript**, integrado à API do TMDB com `fetch()`. Permite explorar títulos, pesquisar, filtrar por gênero e consultar detalhes.
 
-### 💈 [agenda_barbearia](https://github.com/iandreluixz/agenda_barbearia)
-Sistema de agendamento para barbearia, desenvolvido com Node.js, TypeScript e PostgreSQL, com regras de agendamento, banco de dados e envio de e-mails.
+### 🐍 [Jogo da Cobrinha](https://github.com/iandreluixz/jogo-da-cobrinha)
+Projeto de jogo desenvolvido para praticar lógica de programação e desenvolvimento de aplicações.
 
-### 🎬 [PoroFlix](https://github.com/iandreluixz/Poro-Flix)
-Catálogo de filmes e séries desenvolvido com HTML, CSS e JavaScript, consumindo a API do TMDB com `fetch()`. Inclui busca, filtros por gênero, paginação e páginas com detalhes dos títulos.
-
----
-
-📫 **Contato:**
+## 📫 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iandreluixz)
 [![E-mail](https://img.shields.io/badge/E--mail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:contatoandre023@gmail.com)
