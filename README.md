@@ -22,6 +22,9 @@ Tenho estudado **Node.js, Express e PostgreSQL** para construir APIs e aplicaç�
 
 ## 🚀 Projetos em destaque
 
+### 🥤 [Validade em Dia](https://github.com/iandreluixz/data-validade)
+PWA feito para controlar lotes, quantidades e datas de validade de produtos. Tem catálogo, filtros e lembretes de 30, 15 e 7 dias, verificados enquanto o app está aberto. Desenvolvido com **HTML, CSS e JavaScript**, com registros salvos localmente no navegador.
+
 ### 🎮 [API Campo Minado](https://github.com/iandreluixz/api-campo-minado)
 API REST para um jogo de campo minado, desenvolvida com **Node.js e PostgreSQL**. Inclui cadastro e login, controle de saldo, partidas e regras de negócio.
 
